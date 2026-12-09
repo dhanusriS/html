@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Priyanka S - Resume</title>
+    <style>
+        * {
+            font-family: 'Times New Roman', Times, serif !important;
+        }
+        :root {
+            --text-color: #000;
+            --link-color: #000;
+        }
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        body {
+            font-family: var(--font-family);
+            color: var(--text-color);
+            margin: 0;
+            padding: 42px 45px;
+            font-size: 11pt;
+            line-height: 1.35;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 23pt;
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            text-align: center;
+            letter-spacing: 1px;
+            color: #000;
+        }
+        .contact-info {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 10pt;
+        }
+        .contact-info a {
+            color: var(--link-color);
+            text-decoration: none;
+        }
+        .section {
+            margin-bottom: 15px;
+        }
+        .section-title {
+            font-size: 12.5pt;
+            font-weight: bold;
+            color: #000;
+            border-bottom: 1.5px solid #000;
+            margin-bottom: 8px;
+            padding-bottom: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .item {
+            margin-bottom: 10px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-weight: bold;
+            font-size: 11pt;
+        }
+        .item-sub {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 3px;
+            font-size: 10pt;
+            color: #333;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 4px;
+        }
+        .skills-category {
+            margin-bottom: 5px;
+        }
+        .skills-category strong {
+            display: inline-block;
+            width: 135px;
+        }
+        p {
+            margin: 0 0 6px 0;
+            text-align: justify;
+        }
+        .project-title {
+            font-weight: bold;
+            font-size: 11pt;
+        }
+        .project-tech {
+            font-weight: bold;
+            color: #333;
+            font-size: 10pt;
+            margin-bottom: 3px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <h1>Priyanka S</h1>
+    <div class="contact-info">
+        priyankasattiasilane@gmail.com &nbsp;<strong>|</strong>&nbsp; 9080903911 &nbsp;<strong>|</strong>&nbsp; <a href="https://linkedin.com/in/priyanka-s-149141372">linkedin.com/in/priyanka-s-149141372</a> &nbsp;<strong>|</strong>&nbsp; <a href="https://github.com/PriyankaSattiasilane">github.com/PriyankaSattiasilane</a>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Career Objective</div>
+        <p>Aspiring software engineer seeking an opportunity to build a rewarding career by applying my knowledge, analytical thinking, and problem-solving skills while contributing to innovative solutions and continuously developing as a professional.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="item">
+            <div class="item-header">
+                <span>Sri Manakula Vinayagar Engineering College</span>
+                <span>2023 &ndash; Present</span>
+            </div>
+            <div class="item-sub">
+                <span>B.Tech &ndash; Computer and Communication Engineering</span>
+                <span>CGPA: 8.95</span>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span>St. Joseph of Cluny Higher Secondary School</span>
+                <span>2022 &ndash; 2023</span>
+            </div>
+            <div class="item-sub">
+                <span>Higher Secondary Examination (HSE)</span>
+                <span>78.16%</span>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span>St. Joseph of Cluny Higher Secondary School</span>
+                <span>2020 &ndash; 2021</span>
+            </div>
+            <div class="item-sub">
+                <span>Secondary School Leaving Certificate (SSLC)</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        <div class="item">
+            <div class="item-header">
+                <span class="project-title">Deepfake Detection</span>
+            </div>
+            <span class="project-tech">Tech Stack: LSTM, ResNet50, Django, HTML, CSS</span>
+            <div style="margin-top: 4px; text-align: justify;">
+                <div style="margin-bottom: 6px;">A machine learning-based platform designed for real-time detection of fake videos by analyzing facial features and structural inconsistencies to combat misinformation.</div>
+                <div>Trained LSTM and ResNet50 models to accurately detect fake videos.</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span class="project-title">Subtext Live Website</span>
+            </div>
+            <span class="project-tech">Tech Stack: Socket.io, Speech-to-Text API, NLP</span>
+            <div style="margin-top: 4px; text-align: justify;">
+                <div style="margin-bottom: 6px;">A real-time web application that converts live speech into on-screen subtitles with emotion-based color coding and subtitle history to improve accessibility for deaf and hard-of-hearing users.</div>
+                <div>Implemented the frontend interface and integrated the Speech-to-Text API to capture live audio and display the spoken words dynamically on the screen.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="skills-category"><strong>Technical Skills:</strong> Java, SQL, Python, HTML, CSS</div>
+        <div class="skills-category"><strong>Developer Tools:</strong> Canva, VS Code, GitHub</div>
+        <div class="skills-category"><strong>Soft Skills:</strong> Communication, Teamwork, Leadership, Multi-tasking, Problem Solving</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Certification Courses</div>
+        <ul>
+            <li>Python for Data Science (NPTEL)</li>
+            <li>Joy of Computing using Python (NPTEL)</li>
+            <li>The Complete Agile & Scrum Project Management Course (UDEMY)</li>
+            <li>Diplôme d'Études en Langue Française (DELF A1)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Hackathons & Events</div>
+        <ul>
+            <li>Participated in Smart India Hackathon 2024</li>
+            <li>Participated in Innotech 2025 &ndash; SRM, Chennai</li>
+            <li>Participated in TECHDIVATHON 2.0 Hackathon</li>
+        </ul>
+    </div>
+</body>
+</html>
