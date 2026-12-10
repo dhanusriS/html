@@ -1,20 +1,14 @@
-pipeline {
-    agent any
+node {
+    stage('Test SSH Connection') {
+        sshagent(['AWS']) {
+            sh '''
+                echo "Testing SSH connection..."
 
-    stages {
-        stage('Test SSH Connection') {
-            steps {
-                sshagent(['AWS']) {
-                    sh '''
-                        echo "Testing SSH connection..."
-
-                        ssh -o BatchMode=yes \
-                            -o StrictHostKeyChecking=yes \
-                            ubuntu@16.192.62.139 \
-                            "echo SSH SUCCESS"
-                    '''
-                }
-            }
+                ssh -o BatchMode=yes \
+                    -o StrictHostKeyChecking=yes \
+                    ubuntu@16.192.62.139 \
+                    "echo SSH SUCCESS"
+            '''
         }
     }
 }
