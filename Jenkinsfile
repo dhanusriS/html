@@ -27,7 +27,7 @@ pipeline {
 
         stage('Transfer Image and Deploy') {
             steps {
-                sshagent(credentials: ['deploy-server-key']) {
+                sshagent(credentials: ['AWS']) {
                     sh '''#!/bin/bash
                         set -euo pipefail
 
@@ -54,7 +54,7 @@ pipeline {
 
         stage('Verify Deployment') {
             steps {
-                sshagent(credentials: ['deploy-server-key']) {
+                sshagent(credentials: ['AWS']) {
                     sh '''#!/bin/bash
                         set -e
 
