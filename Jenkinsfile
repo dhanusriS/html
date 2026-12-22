@@ -7,9 +7,9 @@ pipeline {
             steps {
                 echo 'Testing SSH Connection...'
 
-                sshagent(credentials: ['ssh-key']) {
+                sshagent(credentials: ['AWS']) {
                     sh '''
-                        ssh -o StrictHostKeyChecking=no ubuntu@YOUR_SERVER_IP "echo SSH Connection Successful"
+                        ssh -o StrictHostKeyChecking=no ubuntu@13.60.163.92 "echo SSH Connection Successful"
                     '''
                 }
             }
